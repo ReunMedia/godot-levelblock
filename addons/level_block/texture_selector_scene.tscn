@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://cxtfndjngv4jf"]
+[gd_scene format=3 uid="uid://cxtfndjngv4jf"]
 
 [ext_resource type="Texture2D" uid="uid://da5akf336dc8" path="res://addons/level_block/clear.svg" id="1"]
 
-[node name="TextureSelector" type="HBoxContainer"]
+[node name="TextureSelector" type="HBoxContainer" unique_id=41334257]
 size_flags_horizontal = 0
 size_flags_vertical = 0
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=623039853]
 texture_filter = 1
 texture_repeat = 2
 custom_minimum_size = Vector2(48, 48)
@@ -15,7 +15,7 @@ texture = ExtResource("1")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="SpinBox" type="SpinBox" parent="."]
+[node name="SpinBox" type="SpinBox" parent="." unique_id=609674537]
 layout_mode = 2
 size_flags_vertical = 4
 min_value = -1.0
