@@ -106,7 +106,7 @@ func refresh():
 	body = PhysicsServer3D.body_create()
 	PhysicsServer3D.body_set_mode(body, PhysicsServer3D.BODY_MODE_STATIC)
 	shape = PhysicsServer3D.concave_polygon_shape_create()
-	PhysicsServer3D.shape_set_data(shape, {"faces" : mesh.get_faces()})
+	PhysicsServer3D.shape_set_data(shape, {"faces": mesh_faces, "backface_collision": false})
 	if is_inside_tree():
 		PhysicsServer3D.body_add_shape(body, shape, global_transform)
 		PhysicsServer3D.body_set_space(body, get_world_3d().space)
